@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Arpit8303/DSA/tree/master/0001-two-sum) |
+| [2256-minimum-average-difference](https://github.com/Arpit8303/DSA/tree/master/2256-minimum-average-difference) |
 | [3467-transform-array-by-parity](https://github.com/Arpit8303/DSA/tree/master/3467-transform-array-by-parity) |
 ## Sorting
 |  |
@@ -73,4 +74,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Arpit8303/DSA/tree/master/0070-climbing-stairs) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Arpit8303/DSA/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
