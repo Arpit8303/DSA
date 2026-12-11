@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Arpit8303/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/Arpit8303/DSA/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Arpit8303/DSA/tree/master/0876-middle-of-the-linked-list) |
+| [2540-minimum-common-value](https://github.com/Arpit8303/DSA/tree/master/2540-minimum-common-value) |
 ## Hash Table
 |  |
 | ------- |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Arpit8303/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Arpit8303/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Arpit8303/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [2540-minimum-common-value](https://github.com/Arpit8303/DSA/tree/master/2540-minimum-common-value) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -42,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Arpit8303/DSA/tree/master/0001-two-sum) |
 | [2256-minimum-average-difference](https://github.com/Arpit8303/DSA/tree/master/2256-minimum-average-difference) |
+| [2540-minimum-common-value](https://github.com/Arpit8303/DSA/tree/master/2540-minimum-common-value) |
 | [3467-transform-array-by-parity](https://github.com/Arpit8303/DSA/tree/master/3467-transform-array-by-parity) |
 ## Sorting
 |  |
@@ -78,4 +81,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Arpit8303/DSA/tree/master/2256-minimum-average-difference) |
+## Binary Search
+|  |
+| ------- |
+| [2540-minimum-common-value](https://github.com/Arpit8303/DSA/tree/master/2540-minimum-common-value) |
 <!---LeetCode Topics End-->
