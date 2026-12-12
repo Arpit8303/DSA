@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Arpit8303/DSA/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Arpit8303/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [2540-minimum-common-value](https://github.com/Arpit8303/DSA/tree/master/2540-minimum-common-value) |
+| [2562-find-the-array-concatenation-value](https://github.com/Arpit8303/DSA/tree/master/2562-find-the-array-concatenation-value) |
 ## Hash Table
 |  |
 | ------- |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Arpit8303/DSA/tree/master/0001-two-sum) |
 | [2256-minimum-average-difference](https://github.com/Arpit8303/DSA/tree/master/2256-minimum-average-difference) |
 | [2540-minimum-common-value](https://github.com/Arpit8303/DSA/tree/master/2540-minimum-common-value) |
+| [2562-find-the-array-concatenation-value](https://github.com/Arpit8303/DSA/tree/master/2562-find-the-array-concatenation-value) |
 | [3467-transform-array-by-parity](https://github.com/Arpit8303/DSA/tree/master/3467-transform-array-by-parity) |
 ## Sorting
 |  |
@@ -85,4 +87,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2540-minimum-common-value](https://github.com/Arpit8303/DSA/tree/master/2540-minimum-common-value) |
+## Simulation
+|  |
+| ------- |
+| [2562-find-the-array-concatenation-value](https://github.com/Arpit8303/DSA/tree/master/2562-find-the-array-concatenation-value) |
 <!---LeetCode Topics End-->
