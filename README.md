@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Arpit8303/DSA/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/Arpit8303/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Arpit8303/DSA/tree/master/0018-4sum) |
+| [0118-pascals-triangle](https://github.com/Arpit8303/DSA/tree/master/0118-pascals-triangle) |
 | [2256-minimum-average-difference](https://github.com/Arpit8303/DSA/tree/master/2256-minimum-average-difference) |
 | [2460-apply-operations-to-an-array](https://github.com/Arpit8303/DSA/tree/master/2460-apply-operations-to-an-array) |
 | [2540-minimum-common-value](https://github.com/Arpit8303/DSA/tree/master/2540-minimum-common-value) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Arpit8303/DSA/tree/master/0070-climbing-stairs) |
+| [0118-pascals-triangle](https://github.com/Arpit8303/DSA/tree/master/0118-pascals-triangle) |
 ## Memoization
 |  |
 | ------- |
