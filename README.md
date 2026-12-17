@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Arpit8303/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Arpit8303/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Arpit8303/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [1512-number-of-good-pairs](https://github.com/Arpit8303/DSA/tree/master/1512-number-of-good-pairs) |
 | [2540-minimum-common-value](https://github.com/Arpit8303/DSA/tree/master/2540-minimum-common-value) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Arpit8303/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Arpit8303/DSA/tree/master/0018-4sum) |
 | [0118-pascals-triangle](https://github.com/Arpit8303/DSA/tree/master/0118-pascals-triangle) |
+| [1512-number-of-good-pairs](https://github.com/Arpit8303/DSA/tree/master/1512-number-of-good-pairs) |
 | [2256-minimum-average-difference](https://github.com/Arpit8303/DSA/tree/master/2256-minimum-average-difference) |
 | [2460-apply-operations-to-an-array](https://github.com/Arpit8303/DSA/tree/master/2460-apply-operations-to-an-array) |
 | [2540-minimum-common-value](https://github.com/Arpit8303/DSA/tree/master/2540-minimum-common-value) |
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [1512-number-of-good-pairs](https://github.com/Arpit8303/DSA/tree/master/1512-number-of-good-pairs) |
 | [3467-transform-array-by-parity](https://github.com/Arpit8303/DSA/tree/master/3467-transform-array-by-parity) |
 ## Stack
 |  |
@@ -82,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Arpit8303/DSA/tree/master/0070-climbing-stairs) |
+| [1512-number-of-good-pairs](https://github.com/Arpit8303/DSA/tree/master/1512-number-of-good-pairs) |
 | [2652-sum-multiples](https://github.com/Arpit8303/DSA/tree/master/2652-sum-multiples) |
 ## Dynamic Programming
 |  |
