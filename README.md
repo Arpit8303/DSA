@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1550-three-consecutive-odds](https://github.com/Arpit8303/DSA/tree/master/1550-three-consecutive-odds) |
 | [1572-matrix-diagonal-sum](https://github.com/Arpit8303/DSA/tree/master/1572-matrix-diagonal-sum) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Arpit8303/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/Arpit8303/DSA/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2256-minimum-average-difference](https://github.com/Arpit8303/DSA/tree/master/2256-minimum-average-difference) |
 | [2460-apply-operations-to-an-array](https://github.com/Arpit8303/DSA/tree/master/2460-apply-operations-to-an-array) |
 | [2540-minimum-common-value](https://github.com/Arpit8303/DSA/tree/master/2540-minimum-common-value) |
@@ -122,4 +123,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Arpit8303/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/Arpit8303/DSA/tree/master/2255-count-prefixes-of-a-given-string) |
 <!---LeetCode Topics End-->
