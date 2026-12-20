@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1550-three-consecutive-odds](https://github.com/Arpit8303/DSA/tree/master/1550-three-consecutive-odds) |
 | [1572-matrix-diagonal-sum](https://github.com/Arpit8303/DSA/tree/master/1572-matrix-diagonal-sum) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Arpit8303/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/Arpit8303/DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Arpit8303/DSA/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2256-minimum-average-difference](https://github.com/Arpit8303/DSA/tree/master/2256-minimum-average-difference) |
 | [2460-apply-operations-to-an-array](https://github.com/Arpit8303/DSA/tree/master/2460-apply-operations-to-an-array) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0143-reorder-list](https://github.com/Arpit8303/DSA/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/Arpit8303/DSA/tree/master/0234-palindrome-linked-list) |
+| [2104-sum-of-subarray-ranges](https://github.com/Arpit8303/DSA/tree/master/2104-sum-of-subarray-ranges) |
 ## Recursion
 |  |
 | ------- |
@@ -124,4 +126,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Arpit8303/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Arpit8303/DSA/tree/master/2255-count-prefixes-of-a-given-string) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Arpit8303/DSA/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
